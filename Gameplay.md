@@ -4,3 +4,7 @@ A lo largo del recorrido el jugador encontrará cofres que contendrá distintas 
 
 Los puntos se van otorgando de manera automática al jugador a lo largo del juego según las acciones que va realizando.
 
+***
+[< Visión](https://github.com/LastCoffeeStudio/IslandShow/wiki/Visi%C3%B3n)
+
+[Estilo>](https://github.com/LastCoffeeStudio/IslandShow/wiki/Estilo)    
