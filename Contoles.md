@@ -14,3 +14,8 @@ El jugador podrá interactuar con el objeto que tenga equipado en ese momento.
 * En caso de que sea un consumible, utilizarlo.
 ##  Cambiar de objeto equipado
 Intercambiar el objeto equipado entre los objetos del inventario.
+
+***
+[< Volver](https://github.com/LastCoffeeStudio/IslandShow/wiki)    
+
+[Gameplay >](https://github.com/LastCoffeeStudio/IslandShow/wiki/Gameplay)
