@@ -33,6 +33,6 @@ B-
 
 
 ***
-[< Volver](https://github.com/LastCoffeeStudio/IslandShow/wiki)    
+[< Controles](https://github.com/LastCoffeeStudio/IslandShow/wiki/Controles)    
 
-[Gameplay >](https://github.com/LastCoffeeStudio/IslandShow/wiki/Gameplay)
+[Características del jugador >](https://github.com/LastCoffeeStudio/IslandShow/wiki/Caracter%C3%ADsticas-del-jugador)
