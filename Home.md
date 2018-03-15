@@ -15,5 +15,5 @@
   * [Kamikaze](https://github.com/LastCoffeeStudio/IslandShow/wiki/Kamikaze)
   * [Lil Robot](https://github.com/LastCoffeeStudio/IslandShow/wiki/Lil-Robot)
 * Armas
-  * [https://github.com/LastCoffeeStudio/IslandShow/wiki/Pistola-de-energ%C3%ADa)
+  * [Pistola de energía](https://github.com/LastCoffeeStudio/IslandShow/wiki/Pistola-de-energ%C3%ADa)
 
