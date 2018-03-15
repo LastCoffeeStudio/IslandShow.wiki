@@ -7,4 +7,4 @@ Los puntos se van otorgando de manera automática al jugador a lo largo del jueg
 ***
 [< Visión](https://github.com/LastCoffeeStudio/IslandShow/wiki/Visi%C3%B3n)
 
-[Estilo>](https://github.com/LastCoffeeStudio/IslandShow/wiki/Estilo)    
+[Estilo >](https://github.com/LastCoffeeStudio/IslandShow/wiki/Estilo)    
