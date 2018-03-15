@@ -1,6 +1,9 @@
-El jugo és muy ràpido en todo momento el jugador tiene de estar atento de su alrededor y de la cúpula que va cerrándose a él.	
+Los Lil robots, son pequeños robots con forma de pelota que viven en manada. Estos tienen tendencia a embestir al jugador quando se les hacerca demasiado.
+
+### Comportamiento
+Los Lil robots se encuentran en manada. Estos se van moviendo y deteniendo dentro de su zona. Cuando el jugador se hacerca a N distancia, los Lil Robots empiezan a rodar en direccion al jugador y lo embisten realizando un pequeño salto.
 
 ***
-[< Gameplay](https://github.com/LastCoffeeStudio/IslandShow/wiki/Gameplay)
+[< Kamikaze](https://github.com/LastCoffeeStudio/IslandShow/wiki/Kamikaze)
 
-[Volver>](https://github.com/LastCoffeeStudio/IslandShow/wiki)    
+[Inicio >](https://github.com/LastCoffeeStudio/IslandShow/wiki)    
