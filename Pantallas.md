@@ -3,4 +3,4 @@
 ***
 [< Inicio](https://github.com/LastCoffeeStudio/IslandShow/wiki)    
 
-[Controles >](https://github.com/LastCoffeeStudio/IslandShow/wiki/Gameplay)
+[Controles >](https://github.com/LastCoffeeStudio/IslandShow/wiki/Controles)
