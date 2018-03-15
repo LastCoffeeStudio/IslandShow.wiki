@@ -1,9 +1,10 @@
 # Movimientos básicos
 El jugador podrá realizar un seguido de acciones básicas.
 ## Moverse
-El jugador se podora desplazar en los 360 grados ha su alrrededor.
+El jugador se podora desplazar en los 360 grados ha su alrrededor, a una velocidad X.
 ## Correr
-El jugador podrá aumentar su velocidad de movimiento.
+El jugador se podora correr en los 360 grados ha su alrrededor, a una velocidad X.
+* Si el jugador esta recargando no podrá correr.
 ## Saltar
 El jugador podrá realizar saltos en el eje vertical.
 ## Apuntar
