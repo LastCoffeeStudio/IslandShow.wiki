@@ -16,6 +16,6 @@ El jugador podrá interactuar con el objeto que tenga equipado en ese momento.
 Intercambiar el objeto equipado entre los objetos del inventario.
 
 ***
-[< Volver](https://github.com/LastCoffeeStudio/IslandShow/wiki)    
+[< Pantallas](https://github.com/LastCoffeeStudio/IslandShow/wiki/Pantallas)    
 
-[Gameplay >](https://github.com/LastCoffeeStudio/IslandShow/wiki/Gameplay)
+[Configuracón de controles >](https://github.com/LastCoffeeStudio/IslandShow/wiki/Configurac%C3%B3n-de-controles)
