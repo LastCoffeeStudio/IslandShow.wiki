@@ -1,6 +1,7 @@
-El jugo és muy ràpido en todo momento el jugador tiene de estar atento de su alrededor y de la cúpula que va cerrándose a él.	
+Pistola sin municion que utiliza un generador de energia para disparar. Esta es la arma que se le otorga al jugador de inicio. Puede realizar un numero N de disparos seguido. Con cada disparo la arma se va calentando hasta que llega a un límite en el que no puedes disparar.
+En caso de no ser usada, está se enfriará.
 
 ***
-[< Gameplay](https://github.com/LastCoffeeStudio/IslandShow/wiki/Gameplay)
+[< Inicio](https://github.com/LastCoffeeStudio/IslandShow/wiki)
 
-[Volver>](https://github.com/LastCoffeeStudio/IslandShow/wiki)    
+[Inicio >](https://github.com/LastCoffeeStudio/IslandShow/wiki)    
