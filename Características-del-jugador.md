@@ -9,6 +9,6 @@ La resistencia se recuperara a lo largo del juego siempre que el jugador no este
 
 
 ***
-[< Gameplay](https://github.com/LastCoffeeStudio/IslandShow/wiki/Gameplay)
+[< Configuración de controles](https://github.com/LastCoffeeStudio/IslandShow/wiki/Configurac%C3%B3n-de-controles)
 
-[Volver>](https://github.com/LastCoffeeStudio/IslandShow/wiki)
+[Inicio >](https://github.com/LastCoffeeStudio/IslandShow/wiki)
