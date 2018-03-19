@@ -21,3 +21,4 @@
 
 ## Arte
 * [Entorno](https://github.com/LastCoffeeStudio/IslandShow/wiki/Entorno)
+* [Personajes](https://github.com/LastCoffeeStudio/IslandShow/wiki/Personajes)
