@@ -3,7 +3,7 @@ El entorno del juego se divide en 4 fases diferenciadas por 4 entornos:
   DESIERTO		BOSQUE		CIUDAD		COLISEO	
 
 	
-
+![](https://drive.google.com/open?id=1kr_IWdrds8l107eGnSUI2qY2tmjAPMTo)
 
 
 Referencias cromáticas:
