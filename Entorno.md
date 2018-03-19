@@ -50,7 +50,7 @@ COLISEO:
 
 Medidas y siluetas:
 
-https://drive.google.com/open?id=1v5JnDKFdNhoBSSrKwSekNmkVkV8oHQOI
+![](https://drive.google.com/open?id=1v5JnDKFdNhoBSSrKwSekNmkVkV8oHQOI)
 
 
 
